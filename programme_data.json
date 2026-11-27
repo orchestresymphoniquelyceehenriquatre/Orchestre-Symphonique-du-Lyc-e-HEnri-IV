@@ -1,0 +1,35 @@
+{
+  "season": "2026 - 2027",
+  "pieces": [
+    {
+      "title": "Symphonie n°2 en si mineur",
+      "composer": "Alexandre Borodine",
+      "category": "Œuvre Principale",
+      "description": "La Symphonie no 2 en si mineur op.5 de Borodine fut commencée en 1869, la même année que son opéra Le Prince Igor avec lequel elle a d'étroits rapports.\n\nLa symphonie fut terminée en 1876, et Borodine la surnomma lui-même Épique. Elle est en effet parcourue d'un puissant héroïsme, notamment son premier mouvement, dont le thème \"épique\" revient tout au long de l'œuvre. Les autres mouvements sont d'une couleur typiquement russe. L'Andante surtout est une superbe mélodie, qui rappelle le célèbre Dans les steppes d'Asie centrale, suivi sans pause du Finale au caractère de fête russe dont le thème est bien connu."
+    },
+    {
+      "title": "Suite pastorale",
+      "composer": "Emmanuel Chabrier",
+      "category": "",
+      "description": "Écrite pour orchestre de chambre entre 1881 et 1888, cette œuvre est un arrangement réalisé par le compositeur lui-même à partir de quatre de ses pièces pour piano — pièces pittoresques : Idylle, Danse villageoise, Sous-bois et Scherzo-valse."
+    }
+  ],
+  "events": [
+    {
+      "type": "repetition",
+      "title": "Répétition 4",
+      "date_start": "2026-11-29T09:00:00",
+      "date_end": "2026-11-29T13:00:00",
+      "location": "Lycée Henri IV, Paris",
+      "description": ""
+    },
+    {
+      "type": "concert",
+      "title": "Concert 1",
+      "date_start": "2026-12-06T00:00:00",
+      "date_end": "2026-12-06T00:00:00",
+      "location": "Lycée Henri IV, Paris",
+      "description": "Premier concert de l'année."
+    }
+  ]
+}

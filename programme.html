@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programme & Agenda - Orchestre Symphonique du Lycée Henri IV</title>
+  <meta name="description" content="Découvrez le programme musical et l'agenda des répétitions et concerts de l'Orchestre Symphonique du Lycée Henri IV à Paris.">
+  <link rel="shortcut icon" href="assets/logo.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .hero-section.hero-small {
+      min-height: auto !important;
+      padding: 5rem 0 2rem 0 !important;
+    }
+    .hero-small .hero-content {
+      padding-top: 1rem !important;
+      padding-bottom: 1rem !important;
+    }
+    .hero-small .hero-title {
+      font-size: 2.2rem !important;
+      margin-bottom: 0.5rem !important;
+    }
+    .hero-small .hero-description {
+      font-size: 1rem !important;
+      margin-bottom: 0 !important;
+      max-width: 600px;
+    }
+    .past-event {
+      display: none !important;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="main-header" id="header">
+    <div class="container header-container">
+      <a href="index.html" class="brand-logo" aria-label="Accueil Orchestre Henri IV">
+        <img src="assets/logo-h4so.svg" alt="Emblème de l'Orchestre Symphonique du Lycée Henri IV" width="52" height="52">
+        <div class="brand-text">
+          <span class="brand-title">Orchestre Symphonique</span>
+          <span class="brand-sub">Lycée Henri IV</span>
+        </div>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu de navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="index.html">L'Orchestre</a></li>
+          <li><a href="programme.html" class="active">Programme & Agenda</a></li>
+          <li><a href="index.html#contact">Contact & Accès</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-section hero-small">
+    <div class="hero-bg">
+      <img src="assets/hero.jpg" alt="Orchestre Symphonique du Lycée Henri IV">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container hero-content">
+      <span class="section-subtitle">Saison 2026 - 2027</span>
+      <h1 class="hero-title">Programme & Agenda</h1>
+      <p class="hero-description">
+        Les œuvres au programme et le calendrier de nos répétitions et concerts à venir.
+      </p>
+    </div>
+  </section>
+
+  <section id="programme-musical" class="section" style="padding-top: 2.5rem;">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Répertoire</span>
+        <h2 class="section-title">Les Œuvres au Programme</h2>
+        <div class="gold-divider"></div>
+      </div>
+      <div class="programme-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-top: 2rem;">
+        
+        <div class="history-card" style="border-top: 4px solid #c5a059;">
+          <span style="font-size: 0.85rem; font-weight: 600; letter-spacing: 1px; color: #c5a059; text-transform: uppercase;">Œuvre Principale</span>
+          <h3 class="card-title" style="margin-top: 0.5rem; font-size: 1.5rem;">Symphonie n°2 en si mineur</h3>
+          <p style="font-style: italic; color: #666; margin-bottom: 0.8rem;">Alexandre Borodine</p>
+          <p>La Symphonie no 2 en si mineur op.5 de Borodine fut commencée en 1869, la même année que son opéra Le Prince Igor avec lequel elle a d'étroits rapports.
+
+La symphonie fut terminée en 1876, et Borodine la surnomma lui-même Épique. Elle est en effet parcourue d'un puissant héroïsme, notamment son premier mouvement, dont le thème "épique" revient tout au long de l'œuvre. Les autres mouvements sont d'une couleur typiquement russe. L'Andante surtout est une superbe mélodie, qui rappelle le célèbre Dans les steppes d'Asie centrale, suivi sans pause du Finale au caractère de fête russe dont le thème est bien connu.</p>
+        </div>
+        <div class="history-card" style="border-top: 4px solid #c5a059;">
+          <span style="font-size: 0.85rem; font-weight: 600; letter-spacing: 1px; color: #c5a059; text-transform: uppercase;"></span>
+          <h3 class="card-title" style="margin-top: 0.5rem; font-size: 1.5rem;">Suite pastorale</h3>
+          <p style="font-style: italic; color: #666; margin-bottom: 0.8rem;">Emmanuel Chabrier</p>
+          <p>Écrite pour orchestre de chambre entre 1881 et 1888, cette œuvre est un arrangement réalisé par le compositeur lui-même à partir de quatre de ses pièces pour piano — pièces pittoresques : Idylle, Danse villageoise, Sous-bois et Scherzo-valse.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="agenda" class="section section-parchment">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Calendrier</span>
+        <h2 class="section-title">Agenda à venir</h2>
+        <div class="gold-divider"></div>
+      </div>
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 2rem;">
+        <div class="agenda-filters" style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+          <button class="btn btn-outline filter-btn active" data-filter="all">Tous les événements à venir</button>
+          <button class="btn btn-outline filter-btn" data-filter="concert">Concerts 🎺</button>
+          <button class="btn btn-outline filter-btn" data-filter="repetition">Répétitions 🎻</button>
+        </div>
+        <button onclick="downloadFullCalendar()" class="btn btn-primary">
+          📥 Exporter l'agenda à venir (.ics)
+        </button>
+      </div>
+      <div id="no-events-msg" style="display: none; text-align: center; padding: 2rem; color: #666; font-style: italic;">
+        Aucun événement à venir pour le moment dans cette catégorie.
+      </div>
+      <div class="agenda-list" style="display: flex; flex-direction: column; gap: 1.2rem;">
+        
+        <div class="agenda-item repetition" data-type="repetition" data-date="2026-11-29T09:00:00" style="background: #fff; border-radius: 8px; padding: 1.2rem 1.5rem; box-shadow: 0 2px 8px rgba(0,0,0,0.06); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; ">
+          <div style="display: flex; align-items: center; gap: 1.5rem;">
+            <div style="background: #f4f0eb; padding: 0.8rem 1.2rem; border-radius: 6px; text-align: center; min-width: 90px;">
+              <span style="display: block; font-size: 0.8rem; font-weight: 700; color: #c5a059; text-transform: uppercase;">DIM</span>
+              <span style="display: block; font-size: 1.6rem; font-weight: 700; line-height: 1.1;">29</span>
+              <span style="display: block; font-size: 0.8rem; color: #666;">NOV 2026</span>
+            </div>
+            <div>
+              <span style="display: inline-block; background: #eef2ff; color: #3730a3; font-size: 0.75rem; font-weight: 600; padding: 0.2rem 0.6rem; border-radius: 12px; margin-bottom: 0.4rem;">Répétition</span>
+              <h3 style="margin: 0; font-size: 1.2rem;">Répétition 4</h3>
+              <p style="margin: 0.3rem 0 0; color: #666; font-size: 0.95rem;">
+                ⏰ 09h - 13h &nbsp;|&nbsp; 📍 Lycée Henri IV, Paris
+              </p>
+            </div>
+          </div>
+          <button onclick="addSingleEvent('Répétition 4', '2026-11-29T09:00:00', '2026-11-29T13:00:00', 'Lycée Henri IV, Paris', '')" class="btn btn-outline" style="font-size: 0.85rem; padding: 0.5rem 0.9rem;">
+            📅 Ajouter
+          </button>
+        </div>
+        <div class="agenda-item concert" data-type="concert" data-date="2026-12-06T00:00:00" style="background: #fff; border-radius: 8px; padding: 1.2rem 1.5rem; box-shadow: 0 2px 8px rgba(0,0,0,0.06); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; border-left: 5px solid #c5a059;">
+          <div style="display: flex; align-items: center; gap: 1.5rem;">
+            <div style="background: #fdf8ed; border: 1px solid #c5a059; padding: 0.8rem 1.2rem; border-radius: 6px; text-align: center; min-width: 90px;">
+              <span style="display: block; font-size: 0.8rem; font-weight: 700; color: #c5a059; text-transform: uppercase;">DIM</span>
+              <span style="display: block; font-size: 1.6rem; font-weight: 700; line-height: 1.1;">06</span>
+              <span style="display: block; font-size: 0.8rem; color: #666;">DÉC 2026</span>
+            </div>
+            <div>
+              <span style="display: inline-block; background: #fef3c7; color: #92400e; font-size: 0.75rem; font-weight: 700; padding: 0.2rem 0.6rem; border-radius: 12px; margin-bottom: 0.4rem;">🎺 Concert</span>
+              <h3 style="margin: 0; font-size: 1.2rem;">Concert 1</h3>
+              <p style="margin: 0.3rem 0 0; color: #666; font-size: 0.95rem;">
+                ⏰ 00h - 00h &nbsp;|&nbsp; 📍 Lycée Henri IV, Paris
+              </p>
+            </div>
+          </div>
+          <button onclick="addSingleEvent('Concert 1', '2026-12-06T00:00:00', '2026-12-06T00:00:00', 'Lycée Henri IV, Paris', 'Premier concert de l'année.')" class="btn btn-primary" style="font-size: 0.85rem; padding: 0.5rem 0.9rem;">
+            📅 Ajouter
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact" class="main-footer">
+    <div class="container footer-container">
+      <div class="footer-col brand-col">
+        <div class="footer-brand">
+          <img src="assets/logo-h4so.svg" alt="Logo Henri IV" width="48" height="48">
+          <div>
+            <h4>Orchestre Symphonique</h4>
+            <p>Lycée Henri IV</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Adresse & Accès</h5>
+        <address>
+          Lycée Henri IV<br>
+          23, rue Clovis · 75005 Paris<br>
+          <strong>Transports :</strong> Métro Cardinal Lemoine (Ligne 10) · RER B Luxembourg
+        </address>
+      </div>
+      <div class="footer-col">
+        <h5>Navigation</h5>
+        <ul class="footer-links">
+          <li><a href="index.html">L'Orchestre</a></li>
+          <li><a href="programme.html">Programme & Agenda</a></li>
+          <li><a href="https://www.instagram.com/orchestresymphoniquehenri4/" target="_blank" rel="noopener">Instagram ↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; Orchestre Symphonique du Lycée Henri IV</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const mainNav = document.getElementById('mainNav');
+    menuToggle.addEventListener('click', () => {
+      const expanded = menuToggle.getAttribute('aria-expanded') === 'true' || false;
+      menuToggle.setAttribute('aria-expanded', !expanded);
+      mainNav.classList.toggle('active');
+    });
+
+    const agendaItems = document.querySelectorAll('.agenda-item');
+    const noEventsMsg = document.getElementById('no-events-msg');
+
+    function purgePastEvents() {
+      const now = new Date();
+      agendaItems.forEach(item => {
+        const eventDateStr = item.getAttribute('data-date');
+        if (eventDateStr) {
+          const eventDate = new Date(eventDateStr);
+          if (eventDate < now) {
+            item.classList.add('past-event');
+          }
+        }
+      });
+    }
+
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    function updateVisibility() {
+      const activeFilterBtn = document.querySelector('.filter-btn.active');
+      const filter = activeFilterBtn ? activeFilterBtn.getAttribute('data-filter') : 'all';
+      let visibleCount = 0;
+
+      agendaItems.forEach(item => {
+        const isPast = item.classList.contains('past-event');
+        const itemType = item.getAttribute('data-type');
+        if (!isPast && (filter === 'all' || itemType === filter)) {
+          item.style.display = 'flex';
+          visibleCount++;
+        } else {
+          item.style.display = 'none';
+        }
+      });
+      noEventsMsg.style.display = (visibleCount === 0) ? 'block' : 'none';
+    }
+
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        updateVisibility();
+      });
+    });
+
+    purgePastEvents();
+    updateVisibility();
+
+    function formatICSDate(dateStr) {
+      const date = new Date(dateStr);
+      return date.toISOString().replace(/-|:|\.\d+/g, '');
+    }
+
+    function addSingleEvent(title, startISO, endISO, location, description) {
+      const startFormatted = formatICSDate(startISO);
+      const endFormatted = formatICSDate(endISO);
+      const icsData = `BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orchestre Symphonique Lycée Henri IV//FR
+BEGIN:VEVENT
+SUMMARY:${title}
+DESCRIPTION:${description}
+LOCATION:${location}
+DTSTART:${startFormatted}
+DTEND:${endFormatted}
+END:VEVENT
+END:VCALENDAR`;
+      const blob = new Blob([icsData], { type: 'text/calendar;charset=utf-8' });
+      const link = document.createElement('a');
+      link.href = window.URL.createObjectURL(blob);
+      link.download = `${title.replace(/[^a-zA-Z0-9]/g, '_')}.ics`;
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+    }
+
+    function downloadFullCalendar() {
+      let eventsICS = '';
+      agendaItems.forEach(item => {
+        if (!item.classList.contains('past-event')) {
+          const title = item.querySelector('h3').innerText;
+          const dateISO = item.getAttribute('data-date');
+          const startFormatted = formatICSDate(dateISO);
+          const endDate = new Date(new Date(dateISO).getTime() + 2 * 60 * 60 * 1000);
+          const endFormatted = formatICSDate(endDate.toISOString());
+          eventsICS += `BEGIN:VEVENT
+SUMMARY:${title}
+DTSTART:${startFormatted}
+DTEND:${endFormatted}
+LOCATION:Lycée Henri IV, 23 rue Clovis 75005 Paris
+END:VEVENT
+`;
+        }
+      });
+
+      if (!eventsICS) {
+        alert("Aucun événement à venir à exporter.");
+        return;
+      }
+
+      const fullIcsData = `BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Orchestre Symphonique Lycée Henri IV//FR
+${eventsICS}END:VCALENDAR`;
+
+      const blob = new Blob([fullIcsData], { type: 'text/calendar;charset=utf-8' });
+      const link = document.createElement('a');
+      link.href = window.URL.createObjectURL(blob);
+      link.download = `Saison_Orchestre_Henri_IV.ics`;
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+    }
+  </script>
+</body>
+</html>
